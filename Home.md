@@ -9,7 +9,7 @@ run_afni_refacer.sh
 1.	Download AFNI following these instructions: https://afni.nimh.nih.gov/pub/dist/doc/htmldoc/background_install/install_instructs/index.html
 You will need to select the correct download for your OS and then make sure prerequisites are installed. 
 
-2.	Open a terminal at your bids data directory parent folder and source /<pathto>/run_afni_refacer.sh
+2.	Open a terminal at your bids data directory parent folder and source /path_to/run_afni_refacer.sh
 It is expecting the following directory structure:
 
 
