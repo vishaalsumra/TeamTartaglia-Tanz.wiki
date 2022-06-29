@@ -20,7 +20,6 @@ xmlns:m="http://schemas.microsoft.com/office/2004/12/omml"
 xmlns="http://www.w3.org/TR/REC-html40">
 
 Defaced volume | 0s in face and ears region
--- | --
 Refaced volume | Smoothed generic face in face and ears region
 Refaced plus volume | Smoothed generic face in face, ear and skull region
 X2 face replacing volumes | Face and ears used to replace
