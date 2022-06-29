@@ -10,8 +10,10 @@ run_afni_refacer.sh
 You will need to select the correct download for your OS and then make sure prerequisites are installed. 
 
 2.	Open a terminal at your bids data directory parent folder and `source /path_to/run_afni_refacer.sh`
+
 It is expecting the following directory structure:
 
+***Insert image***
 
 3.	It will take approx. 5 minutes to run per subject (50 subjects will take just over 4 hours).  The output will be 5 different nii.gz volumes:
 
