@@ -13,6 +13,8 @@ The purpose of running these scripts is to create a BIDS-compliant dataset out o
 
 1.	Create the following directory structure to start:
 
+***insert image***
+
 
 2.	Open a terminal at your original_scans directory and `source tar_extract.sh`
 
@@ -37,11 +39,16 @@ This script will loop over all subjects and all extracted scan directories to co
 
 This script creates the empty directory structure for your bids converted data that you will populate in the next step.
 
+***insert image***
+
 
 5.	Open terminal at project directory and `source rename_move_bids.sh`
 
 This script is going to copy all the converted nii and json files from your original_scans directory to your new BIDS directories and populate the anat, dwi, func, and perf subdirectories.
+
 Using the FTLD dataset as an example, here is what types of scans will populate which folders:
+
+***insert image***
 
 
 
