@@ -13,7 +13,7 @@ You will need to select the correct download for your OS and then make sure prer
 
 It is expecting the following directory structure:
 
-***Insert image***
+![](TeamTartaglia-Tanz/images/AFNI_screenshot.png)
 
 3.	It will take approx. 5 minutes to run per subject (50 subjects will take just over 4 hours).  The output will be 5 different nii.gz volumes:
 
