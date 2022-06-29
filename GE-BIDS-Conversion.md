@@ -6,7 +6,7 @@ The purpose of running these scripts is to create a BIDS-compliant dataset out o
   [tar_extract.sh](https://github.com/vishaalsumra/TeamTartaglia-Tanz/blob/main/tar_extract.sh)
 
  [dcm2niix_loop.sh](https://github.com/vishaalsumra/TeamTartaglia-Tanz/blob/main/dcm2niix_loop.sh)
- * mkdir_bids.sh
+ [mkdir_bids.sh](https://github.com/vishaalsumra/TeamTartaglia-Tanz/blob/main/mkdir_bids.sh)
  * rename_move_bids.sh
  * add_sub_prefix.sh
 
