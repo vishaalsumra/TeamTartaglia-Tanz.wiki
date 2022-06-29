@@ -3,7 +3,7 @@
 The purpose of running the script is to anonymize and de-identify data for upload to high-power computing clusters or sharing data.
 
 ## Code:
-run_afni_refacer.sh
+[run_afni_refacer.sh](https://github.com/vishaalsumra/TeamTartaglia-Tanz/blob/main/run_afni_refacer.sh)
 
 ## Steps:
 1.	Download AFNI following these instructions: https://afni.nimh.nih.gov/pub/dist/doc/htmldoc/background_install/install_instructs/index.html
