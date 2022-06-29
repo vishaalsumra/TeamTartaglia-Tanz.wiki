@@ -3,7 +3,8 @@
 The purpose of running these scripts is to create a BIDS-compliant dataset out of GE MRI data, which BIDS conversion software does not work on.
 
 ## Code:
- * tar_extract.sh
+  [tar_extract.sh](https://github.com/vishaalsumra/TeamTartaglia-Tanz/blob/main/tar_extract.sh)
+
  * dcm2niix_loop.sh
  * mkdir_bids.sh
  * rename_move_bids.sh
