@@ -6,15 +6,18 @@ The purpose of running these scripts is to create a BIDS-compliant dataset out o
   [tar_extract.sh](https://github.com/vishaalsumra/TeamTartaglia-Tanz/blob/main/tar_extract.sh)
 
  [dcm2niix_loop.sh](https://github.com/vishaalsumra/TeamTartaglia-Tanz/blob/main/dcm2niix_loop.sh)
+
  [mkdir_bids.sh](https://github.com/vishaalsumra/TeamTartaglia-Tanz/blob/main/mkdir_bids.sh)
- * rename_move_bids.sh
- * add_sub_prefix.sh
+ 
+ [rename_move_bids.sh](https://github.com/vishaalsumra/TeamTartaglia-Tanz/blob/main/rename_move_bids.sh)
+
+ [add_sub_prefix.sh](https://github.com/vishaalsumra/TeamTartaglia-Tanz/blob/main/add_sub_prefix.sh)
 
 ## Steps:
 
 1.	Create the following directory structure to start:
 
-***insert image***
+![](https://github.com/vishaalsumra/TeamTartaglia-Tanz/blob/main/images/BIDS_con_directory_structure.png)
 
 
 2.	Open a terminal at your original_scans directory and `source tar_extract.sh`
@@ -40,7 +43,7 @@ This script will loop over all subjects and all extracted scan directories to co
 
 This script creates the empty directory structure for your bids converted data that you will populate in the next step.
 
-***insert image***
+![](https://github.com/vishaalsumra/TeamTartaglia-Tanz/blob/main/images/mkdir_bids_image.png)
 
 
 5.	Open terminal at project directory and `source rename_move_bids.sh`
@@ -49,9 +52,7 @@ This script is going to copy all the converted nii and json files from your orig
 
 Using the FTLD dataset as an example, here is what types of scans will populate which folders:
 
-***insert image***
-
-
+![](https://github.com/vishaalsumra/TeamTartaglia-Tanz/blob/main/images/rename_move_bids.png)
 
 
 6.	Finally, open a terminal at the BIDS_data directory and `source add_sub_prefix.sh`
